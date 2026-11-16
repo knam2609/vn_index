@@ -3,7 +3,10 @@ streamlit
 pandas>=2.2,<3
 matplotlib
 scikit-learn
-numpy
+# neuralprophet 0.9 requires numpy<2.
+numpy>=1.25,<2
+# pyarrow 26+ refuses to import with numpy<2 (used by st.dataframe).
+pyarrow>=12,<26
 torch
 neuralprophet
 statsmodels
